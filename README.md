@@ -25,7 +25,7 @@
 | 仓库名 | 说明 |
 | :--- | :--- |
 | lab-management-system-nextjs @ v0.3.87-20261004 | 基于 Next.js 15 + TypeScript 的实验室管理系统（开发端口 5201），卷六贯穿项目：功能切片、schema 变更链、预约模块与资源管理联动、跨仓协同、复杂缺陷攻坚、慢查询性能观测到工程化沉淀 |
-| saas-identity-platform-nextjs @ v0.7.70-20261004 | 基于 Next.js 15 / App Router + TypeScript 的 SaaS 多租户身份平台（端口 5101），卷五贯穿项目：契约先行六层全栈切片——openapi 契约变更与客户端生成、drizzle 数据层、服务端端点、react-query 前端接入、测试与交叉审查防线、部署上线与冒烟验证 |
+| saas-identity-platform-nextjs @ v0.7.70-20261004 | 基于 Next.js 15 / App Router + TypeScript 的 SaaS 多租户多应用身份平台（端口 5101），卷五贯穿项目：契约先行六层全栈切片——openapi 契约变更与客户端生成、drizzle 数据层、服务端端点、react-query 前端接入、测试与交叉审查防线、部署上线与冒烟验证 |
 
 > 配套案例仓库为独立可跑的真实工程，均以冻结 tag 发布、与书稿章节锚定，clone 后切到对应 tag 即可按章跟跑；仓库地址随本书配书资源公布。
 
