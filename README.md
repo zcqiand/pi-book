@@ -1,61 +1,63 @@
-# Pi 从入门到项目实践 - 代码清单
+# Pi from Basics to Practice - Code Listings
 
-## 关于本书
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
-《Pi 从入门到项目实践》是一本锚定 Pi 1.0.2 冻结版本写作、面向工程化实战的终端 AI 编程智能体教程书：以 MIT 开源、模型无关的 Pi（pi CLI）为载体，沿「用工具 → 改工具 → 嵌工具」的完整阶梯，从安装跑通走到 TypeScript 扩展开发与 packages 分发，再到 CLI／JSON 事件流／RPC／SDK 嵌入自有系统与 CI，最终在两个冻结 tag 的真实 Next.js 15 全栈仓上完成项目实践收官。正文只讲稳定概念（智能体循环、会话树、扩展模型、SDK 契约），易变的安装命令与界面细节集中在附录并标注「截至 Pi 冻结版本」。
+## About This Book
 
-全书 36 章六卷：卷一入门篇·第一次驱动终端智能体（心智模型与模型选型），卷二日常篇·把 Pi 用成主力工具（交互、提示词、会话三技能与两轮实战），卷三定制篇·从用到改（自研扩展包并分发共享），卷四自动化篇·从命令行到嵌入式（脚本化与嵌入式两条程序化通道、无人值守安全边界），卷五项目实践一·saas 身份平台全栈切片（契约先行六层切片：契约→数据→服务端→前端→测试→部署），卷六项目实践二·实验室管理系统攻坚（功能切片、跨仓协同、缺陷攻坚、性能观测，以双仓复盘与工作流收束）。实战章 17 章占全书 47%。你不一定用过 Pi：有任意一门编程语言基础、会用命令行即可开读；已在用其他 AI 编程工具的开发者，可从第 1 章的三类工具选型对照切入。
+"Pi from Basics to Practice" is a tutorial book on terminal AI coding agents, written against the frozen Pi 1.0.2 release and aimed at engineering practice: using Pi (the pi CLI), an MIT-licensed, model-agnostic tool, as its vehicle, it follows the complete ladder of "use the tool → modify the tool → embed the tool" — from installation and a first run to TypeScript extension development and packages distribution, then to embedding in your own systems and CI via CLI / JSON event stream / RPC / SDK, and finally to a project practice finale on two real Next.js 15 full-stack repositories at frozen tags. The main text covers only stable concepts (agent loop, session tree, extension model, SDK contract); changeable installation commands and UI details are gathered in the appendix with a note that they are "as of the frozen Pi version."
 
-## 本书特点
+The book has 36 chapters in six volumes: Volume 1, Getting Started — Driving a Terminal Agent for the First Time (mental model and model selection); Volume 2, Daily Use — Making Pi Your Main Tool (interaction, prompts, and sessions: three skills plus two rounds of hands-on practice); Volume 3, Customization — From Use to Modification (building your own extension packages and distributing them); Volume 4, Automation — From Command Line to Embedded (two programmatic channels, scripting and embedding, plus the unattended security boundary); Volume 5, Project Practice I — Full-Stack Slices of a SaaS Identity Platform (contract-first six-layer slices: contract → data → server → frontend → tests → deployment); Volume 6, Project Practice II — Tackling a Lab Management System (feature slices, cross-repository collaboration, defect resolution, performance observation, closing with a two-repository retrospective and workflow). The 17 hands-on chapters account for 47% of the book. You do not necessarily need to have used Pi: a foundation in any programming language and familiarity with the command line are enough to start; developers already using other AI coding tools can jump in via the comparison of the three tool categories in Chapter 1.
 
-**第一，开源模型无关主线，不被厂商绑架。** Pi 为 MIT 协议，可源码级讲解；订阅、API key、本地模型均可接入，15+ 模型提供商自由切换，书稿不被单一厂商的产品迭代节奏牵着走。
+## What Makes This Book Different
 
-**第二，「用→改→嵌」完整阶梯一次走通。** 从日常使用到 TypeScript 扩展开发与 packages 分发，再到 CLI、JSON 事件流、RPC、SDK 四通道嵌入生产与 CI 流水线，不满足于「会用」。
+**First, an open, model-agnostic main line that keeps you out of vendor lock-in.** Pi is MIT-licensed and can be explained at the source-code level; subscriptions, API keys, and local models all work, with 15+ model providers to switch between freely, so the manuscript is not driven by any single vendor's product release cadence.
 
-**第三，双真实案例仓贯穿，终点不是示范小工具。** 后半部 17 章在两个冻结 tag 的 Next.js 15 全栈仓上做契约先行切片、部署上线与跨仓攻坚，每章交付物落到可验证端口与构建测试，clone 即跑。
+**Second, the full "use → modify → embed" ladder in one pass.** From daily use to TypeScript extension development and packages distribution, then to embedding into production and CI pipelines through four channels — CLI, JSON event stream, RPC, and SDK — with no stopping at "knowing how to use it."
 
-**第四，安全当纪律讲，双防线独立成章。** Pi 以宿主权限运行、不提供沙箱——第 10 章立交互期信任机制与危险命令拦截，第 19 章立无人值守最小权限边界，从第一天起训练三条纪律：信任确认、危险命令拦截、最小权限自动化。
+**Third, two real case repositories run through the book — the destination is not a toy demo.** The 17 chapters in the second half carry out contract-first slices, deployment, and cross-repository problem-solving on two Next.js 15 full-stack repositories at frozen tags; every chapter's deliverable lands on verifiable ports and build tests, and you can clone and run.
 
-**第五，通识兜底，换工具也不白学。** 开篇即给终端智能体选型对照（智能体、补全工具、聊天助手三类边界），即使你最终选的不是 Pi，也能带走一套完整的终端 AI 工程化方法论。
+**Fourth, security is taught as discipline, with two defense lines in dedicated chapters.** Pi runs with host privileges and provides no sandbox — Chapter 10 establishes the interactive trust mechanism and dangerous-command interception, and Chapter 19 establishes the least-privilege boundary for unattended operation, training three disciplines from day one: trust confirmation, dangerous-command interception, and least-privilege automation.
 
-**第六，每章交付物导向，版本冻结口径可追溯。** 学完的标准不是「读完」，而是章末交付物逐项达成；全书锚定 Pi 1.0.2 冻结版本与双仓冻结 tag，每章代码与命令标注来源仓与版本口径，可运行、可测试、可追溯。
+**Fifth, general principles as a safety net — your study is not wasted if you switch tools.** The opening gives a selection comparison for terminal agents (the boundaries among agents, completion tools, and chat assistants), so even if you ultimately choose something other than Pi, you take away a complete engineering methodology for terminal AI.
 
-## 案例仓库
+**Sixth, every chapter is deliverable-oriented, with traceable frozen-version details.** The standard for finishing is not "having read it" but achieving each end-of-chapter deliverable item by item; the book is anchored to the frozen Pi 1.0.2 release and the frozen tags of both repositories, and each chapter's code and commands note their source repository and version baseline — runnable, testable, traceable.
 
-| 仓库名 | 说明 |
+## Case Repositories
+
+| Repository | Description |
 | :--- | :--- |
-| lab-management-system-nextjs @ v0.3.87-20261004 | 基于 Next.js 15 + TypeScript 的实验室管理系统（开发端口 5201），卷六贯穿项目：功能切片、schema 变更链、预约模块与资源管理联动、跨仓协同、复杂缺陷攻坚、慢查询性能观测到工程化沉淀 |
-| saas-identity-platform-nextjs @ v0.7.70-20261004 | 基于 Next.js 15 / App Router + TypeScript 的 SaaS 多租户多应用身份平台（端口 5101），卷五贯穿项目：契约先行六层全栈切片——openapi 契约变更与客户端生成、drizzle 数据层、服务端端点、react-query 前端接入、测试与交叉审查防线、部署上线与冒烟验证 |
+| lab-management-system-nextjs @ v0.3.87-20261004 | Lab management system built on Next.js 15 + TypeScript (dev port 5201), the Volume 6 end-to-end project: feature slices, schema change chains, appointment module linked with resource management, cross-repository collaboration, complex defect resolution, slow-query performance observation, and engineering consolidation |
+| saas-identity-platform-nextjs @ v0.7.70-20261004 | SaaS multi-tenant multi-app identity platform built on Next.js 15 / App Router + TypeScript (port 5101), the Volume 5 end-to-end project: contract-first six-layer full-stack slices — openapi contract changes and client generation, drizzle data layer, server endpoints, react-query frontend integration, testing and cross-review defense line, deployment and smoke verification |
 
-> 配套案例仓库为独立可跑的真实工程，均以冻结 tag 发布、与书稿章节锚定，clone 后切到对应 tag 即可按章跟跑；仓库地址随本书配书资源公布。
+> The companion case repositories are real, stand-alone runnable projects, each released with a frozen tag and anchored to the book's chapters; clone, check out the matching tag, and follow along chapter by chapter. Repository URLs are published in the book's companion resources.
 
-## 代码清单说明
+## About the Code Listings
 
-本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
+All code listings in this book are collected in this directory, corresponding to the "代码清单 N-M" (Listing N-M) caption blocks in the manuscript.
 
-### 运行环境
+### Environment
 
 ```bash
-# Pi 本体安装（Node.js >= 22.19；全书实测锚定 Pi 1.0.2，第 2 章含平台适配专节）
+# Install Pi itself (Node.js >= 22.19; all hands-on verification in the book is anchored to Pi 1.0.2, and Chapter 2 includes a dedicated platform-adaptation section)
 npm install -g --ignore-scripts @earendil-works/pi-coding-agent
 pi --version
-# 模型接入三选一：订阅 / API key / 本地模型（15+ 提供商接入与选型见第 4 章）
-# 案例卷（第 20-36 章）环境要求：Node.js、Git、PostgreSQL
+# Three ways to connect a model: subscription / API key / local model (see Chapter 4 for 15+ provider integrations and selection)
+# Environment requirements for the case volumes (Chapters 20-36): Node.js, Git, PostgreSQL
 node --version
 git --version
 psql --version
-# 克隆双案例仓库后切到冻结 tag（仓库地址随本书配书资源公布）
+# Clone the two case repositories and check out the frozen tags (repository URLs are published in the book's companion resources)
 cd saas-identity-platform-nextjs
 git checkout v0.7.70-20261004
 npm ci
 npm run dev
-# 浏览器访问 http://localhost:5101（lab-management-system-nextjs 为 5201）
+# Open http://localhost:5101 in the browser (lab-management-system-nextjs uses 5201)
 ```
 
-### 目录结构
+### Directory Structure
 
 ```
 src/
-├── 代码清单1-* … 代码清单33-*   # 第 1-33 章，共 49 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
-└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+├── 代码清单1-* … 代码清单33-*   # Chapters 1-33, 49 listing files in total (named 「代码清单N-M_ 描述.扩展名」, i.e. ListingN-M_description.ext)
+└── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```
