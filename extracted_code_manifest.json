@@ -3,7 +3,7 @@
     "title": "代码清单1-1: 确认 Node 与 npm 就绪",
     "lang": "bash",
     "chapter_file": "chapter-001.md",
-    "line": 67,
+    "line": 81,
     "extracted_file": "src\\代码清单1-1_ 确认 Node 与 npm 就绪.sh",
     "source": null
   },
@@ -11,7 +11,7 @@
     "title": "代码清单1-2: 全局安装 Pi（官方 quickstart 命令）",
     "lang": "bash",
     "chapter_file": "chapter-001.md",
-    "line": 77,
+    "line": 91,
     "extracted_file": "src\\代码清单1-2_ 全局安装 Pi（官方 quickstart 命令）.sh",
     "source": null
   },
@@ -19,7 +19,7 @@
     "title": "代码清单1-3: 版本确认",
     "lang": "bash",
     "chapter_file": "chapter-001.md",
-    "line": 85,
+    "line": 99,
     "extracted_file": "src\\代码清单1-3_ 版本确认.sh",
     "source": null
   },
@@ -27,7 +27,7 @@
     "title": "代码清单2-1: Windows 原生路径就绪确认",
     "lang": "bash",
     "chapter_file": "chapter-002.md",
-    "line": 30,
+    "line": 41,
     "extracted_file": "src\\代码清单2-1_ Windows 原生路径就绪确认.sh",
     "source": null
   },
@@ -35,23 +35,23 @@
     "title": "代码清单2-2: 建立练习目录",
     "lang": "bash",
     "chapter_file": "chapter-002.md",
-    "line": 72,
+    "line": 83,
     "extracted_file": "src\\代码清单2-2_ 建立练习目录.sh",
     "source": null
   },
   {
-    "title": "代码清单2-3: 沙盘道具 bug.js（自带一处缺陷的 slugify）",
+    "title": "代码清单2-3: 沙盘题目本体（自带一处缺陷的 slugify）(教学片段)",
     "lang": "javascript",
     "chapter_file": "chapter-002.md",
-    "line": 83,
-    "extracted_file": "src\\代码清单2-3_ 沙盘道具 bug.js（自带一处缺陷的 slugify）.js",
+    "line": 94,
+    "extracted_file": "src\\代码清单2-3_ 沙盘题目本体（自带一处缺陷的 slugify）(教学片段).js",
     "source": null
   },
   {
     "title": "代码清单2-4: 沙盘道具 test.js（三个用例的验证器）",
     "lang": "javascript",
     "chapter_file": "chapter-002.md",
-    "line": 99,
+    "line": 110,
     "extracted_file": "src\\代码清单2-4_ 沙盘道具 test.js（三个用例的验证器）.js",
     "source": null
   },
@@ -59,48 +59,48 @@
     "title": "代码清单2-6: 修复后复验 node test.js",
     "lang": "bash",
     "chapter_file": "chapter-002.md",
-    "line": 188,
+    "line": 210,
     "extracted_file": "src\\代码清单2-6_ 修复后复验 node test.js.sh",
     "source": null
   },
   {
-    "title": "代码清单3-1: 双 bug 标本 rank.js（修复前）",
+    "title": "代码清单3-1: 双 bug 标本全文（修复前）(教学片段)",
     "lang": "javascript",
     "chapter_file": "chapter-003.md",
     "line": 36,
-    "extracted_file": "src\\代码清单3-1_ 双 bug 标本 rank.js（修复前）.js",
+    "extracted_file": "src\\代码清单3-1_ 双 bug 标本全文（修复前）(教学片段).js",
     "source": null
   },
   {
-    "title": "代码清单3-3: Pi 修复后的 rank.js（实测）",
+    "title": "代码清单3-3: Pi 修复后的标本全文(教学片段)",
     "lang": "javascript",
     "chapter_file": "chapter-003.md",
     "line": 125,
-    "extracted_file": "src\\代码清单3-3_ Pi 修复后的 rank.js（实测）.js",
+    "extracted_file": "src\\代码清单3-3_ Pi 修复后的标本全文(教学片段).js",
     "source": null
   },
   {
     "title": "代码清单4-2: 双跑任务的验证器 pal.test.js",
     "lang": "javascript",
     "chapter_file": "chapter-004.md",
-    "line": 45,
+    "line": 57,
     "extracted_file": "src\\代码清单4-2_ 双跑任务的验证器 pal.test.js.js",
     "source": null
   },
   {
-    "title": "代码清单4-3: 模型 A（主力档）的 isPalindrome 实现（实测）",
+    "title": "代码清单4-3: 模型 A（主力档）的 isPalindrome 实现(教学片段)",
     "lang": "javascript",
     "chapter_file": "chapter-004.md",
-    "line": 94,
-    "extracted_file": "src\\代码清单4-3_ 模型 A（主力档）的 isPalindrome 实现（实测）.js",
+    "line": 106,
+    "extracted_file": "src\\代码清单4-3_ 模型 A（主力档）的 isPalindrome 实现(教学片段).js",
     "source": null
   },
   {
-    "title": "代码清单4-4: 模型 B（轻量档）的 isPalindrome 实现（实测）",
+    "title": "代码清单4-4: 模型 B（轻量档）的 isPalindrome 实现(教学片段)",
     "lang": "javascript",
     "chapter_file": "chapter-004.md",
-    "line": 108,
-    "extracted_file": "src\\代码清单4-4_ 模型 B（轻量档）的 isPalindrome 实现（实测）.js",
+    "line": 120,
+    "extracted_file": "src\\代码清单4-4_ 模型 B（轻量档）的 isPalindrome 实现(教学片段).js",
     "source": null
   },
   {
@@ -112,11 +112,11 @@
     "source": null
   },
   {
-    "title": "代码清单5-3: 演示道具 sample.js",
+    "title": "代码清单5-3: 演示道具模块全文(教学片段)",
     "lang": "javascript",
     "chapter_file": "chapter-005.md",
     "line": 94,
-    "extracted_file": "src\\代码清单5-3_ 演示道具 sample.js.js",
+    "extracted_file": "src\\代码清单5-3_ 演示道具模块全文(教学片段).js",
     "source": null
   },
   {
@@ -163,32 +163,32 @@
     "title": "代码清单11-3: hello.js，官方 hello 示例的 js 形态（教学片段，非仓内文件）",
     "lang": "javascript",
     "chapter_file": "chapter-011.md",
-    "line": 106,
+    "line": 120,
     "extracted_file": "src\\代码清单11-3_ hello.js，官方 hello 示例的 js 形态（教学片段，非仓内文件）.js",
     "source": null
   },
   {
-    "title": "代码清单14-1: wc-ext/package.json（第一个版本）",
+    "title": "代码清单14-1: 扩展包身份证文件（第一个版本）(教学片段)",
     "lang": "json",
     "chapter_file": "chapter-014.md",
     "line": 41,
-    "extracted_file": "src\\代码清单14-1_ wc-ext_package.json（第一个版本）.json",
+    "extracted_file": "src\\代码清单14-1_ 扩展包身份证文件（第一个版本）(教学片段).json",
     "source": null
   },
   {
-    "title": "代码清单14-2: wc-ext/index.ts（上）：统计核心，两清单相接即全部可执行代码",
+    "title": "代码清单14-2: 扩展包源码（上）：统计核心，两清单相接即全部可执行代码(教学片段)",
     "lang": "typescript",
     "chapter_file": "chapter-014.md",
     "line": 63,
-    "extracted_file": "src\\代码清单14-2_ wc-ext_index.ts（上）：统计核心，两清单相接即全部可执行代码.ts",
+    "extracted_file": "src\\代码清单14-2_ 扩展包源码（上）：统计核心，两清单相接即全部可执行代码(教学片段).ts",
     "source": null
   },
   {
-    "title": "代码清单14-3: wc-ext/index.ts（下）：双注入面，与上清单相接即全部可执行代码",
+    "title": "代码清单14-3: 扩展包源码（下）：双注入面，与上清单相接即全部可执行代码(教学片段)",
     "lang": "typescript",
     "chapter_file": "chapter-014.md",
     "line": 95,
-    "extracted_file": "src\\代码清单14-3_ wc-ext_index.ts（下）：双注入面，与上清单相接即全部可执行代码.ts",
+    "extracted_file": "src\\代码清单14-3_ 扩展包源码（下）：双注入面，与上清单相接即全部可执行代码(教学片段).ts",
     "source": null
   },
   {
@@ -200,58 +200,58 @@
     "source": null
   },
   {
-    "title": "代码清单15-5: eventstats.py 全文（管道实时统计，实测原件照录）",
+    "title": "代码清单15-5: 事件流统计脚本全文（管道实时统计）(教学片段)",
     "lang": "python",
     "chapter_file": "chapter-015.md",
-    "line": 123,
-    "extracted_file": "src\\代码清单15-5_ eventstats.py 全文（管道实时统计，实测原件照录）.py",
+    "line": 147,
+    "extracted_file": "src\\代码清单15-5_ 事件流统计脚本全文（管道实时统计）(教学片段).py",
     "source": null
   },
   {
     "title": "代码清单16-1: SDK 场地准备（锁冻结版本，与 CLI 同版本）",
     "lang": "bash",
     "chapter_file": "chapter-016.md",
-    "line": 36,
+    "line": 49,
     "extracted_file": "src\\代码清单16-1_ SDK 场地准备（锁冻结版本，与 CLI 同版本）.sh",
     "source": null
   },
   {
-    "title": "代码清单16-2: qa-app.ts 全文（教学码，提供商与模型已化名）",
+    "title": "代码清单16-2: 问答小应用全文(教学片段，提供商与模型已化名)",
     "lang": "typescript",
     "chapter_file": "chapter-016.md",
-    "line": 48,
-    "extracted_file": "src\\代码清单16-2_ qa-app.ts 全文（教学码，提供商与模型已化名）.ts",
+    "line": 61,
+    "extracted_file": "src\\代码清单16-2_ 问答小应用全文(教学片段，提供商与模型已化名).ts",
     "source": null
   },
   {
-    "title": "代码清单16-5: rpc-drive.py 全文（教学码，模型已化名）",
+    "title": "代码清单16-5: 外部驱动脚本全文(教学片段，模型已化名)",
     "lang": "python",
     "chapter_file": "chapter-016.md",
-    "line": 144,
-    "extracted_file": "src\\代码清单16-5_ rpc-drive.py 全文（教学码，模型已化名）.py",
+    "line": 169,
+    "extracted_file": "src\\代码清单16-5_ 外部驱动脚本全文(教学片段，模型已化名).py",
     "source": null
   },
   {
     "title": "代码清单17-1: 流水线场地准备（沿用第 16 章同款，锁冻结版本）",
     "lang": "bash",
     "chapter_file": "chapter-017.md",
-    "line": 36,
+    "line": 57,
     "extracted_file": "src\\代码清单17-1_ 流水线场地准备（沿用第 16 章同款，锁冻结版本）.sh",
     "source": null
   },
   {
-    "title": "代码清单17-2: pipeline.ts 主链节选（任务清单+核验器+主 try 链；教学码，提供商与模型已化名）",
+    "title": "代码清单17-2: 流水线主链节选（任务清单+核验器+主 try 链）(教学片段，提供商与模型已化名)",
     "lang": "typescript",
     "chapter_file": "chapter-017.md",
-    "line": 47,
-    "extracted_file": "src\\代码清单17-2_ pipeline.ts 主链节选（任务清单+核验器+主 try 链；教学码，提供商与模型已化名）.ts",
+    "line": 68,
+    "extracted_file": "src\\代码清单17-2_ 流水线主链节选（任务清单+核验器+主 try 链）(教学片段，提供商与模型已化名).ts",
     "source": null
   },
   {
     "title": "代码清单17-4: 健康跑产出物 report.md（截至冻结版本实测，模型已化名）",
     "lang": "markdown",
     "chapter_file": "chapter-017.md",
-    "line": 199,
+    "line": 220,
     "extracted_file": "src\\代码清单17-4_ 健康跑产出物 report.md（截至冻结版本实测，模型已化名）.md",
     "source": null
   },
@@ -259,7 +259,7 @@
     "title": "代码清单18-1: 流水线场地准备（练习沙盘 git 仓，路径已化名）",
     "lang": "bash",
     "chapter_file": "chapter-018.md",
-    "line": 45,
+    "line": 60,
     "extracted_file": "src\\代码清单18-1_ 流水线场地准备（练习沙盘 git 仓，路径已化名）.sh",
     "source": null
   },
@@ -267,7 +267,7 @@
     "title": "代码清单18-2: pipeline.sh 四段主链节选（教学码，提供商与模型已化名）",
     "lang": "bash",
     "chapter_file": "chapter-018.md",
-    "line": 58,
+    "line": 73,
     "extracted_file": "src\\代码清单18-2_ pipeline.sh 四段主链节选（教学码，提供商与模型已化名）.sh",
     "source": null
   },
@@ -275,31 +275,31 @@
     "title": "代码清单18-4: 正路跑绿产出物 summary.final（全文；截至冻结版本实测，模型已化名）",
     "lang": "markdown",
     "chapter_file": "chapter-018.md",
-    "line": 138,
+    "line": 153,
     "extracted_file": "src\\代码清单18-4_ 正路跑绿产出物 summary.final（全文；截至冻结版本实测，模型已化名）.md",
     "source": null
   },
   {
-    "title": "代码清单18-7: pr-summary 流水线 workflow 教学配置（凭据走 secrets，平台行为不对码）",
+    "title": "代码清单18-7: pr-summary 流水线 workflow 教学配置（凭据走 secrets，平台行为不对码）(教学片段)",
     "lang": "yaml",
     "chapter_file": "chapter-018.md",
-    "line": 192,
-    "extracted_file": "src\\代码清单18-7_ pr-summary 流水线 workflow 教学配置（凭据走 secrets，平台行为不对码）.yml",
+    "line": 207,
+    "extracted_file": "src\\代码清单18-7_ pr-summary 流水线 workflow 教学配置（凭据走 secrets，平台行为不对码）(教学片段).yml",
     "source": null
   },
   {
-    "title": "代码清单19-1: pipeline19.ts 主链节选（授权面进会话配置；教学码，提供商与模型已化名）",
+    "title": "代码清单19-1: 流水线主链节选（授权面进会话配置）(教学片段，提供商与模型已化名)",
     "lang": "typescript",
     "chapter_file": "chapter-019.md",
     "line": 32,
-    "extracted_file": "src\\代码清单19-1_ pipeline19.ts 主链节选（授权面进会话配置；教学码，提供商与模型已化名）.ts",
+    "extracted_file": "src\\代码清单19-1_ 流水线主链节选（授权面进会话配置）(教学片段，提供商与模型已化名).ts",
     "source": null
   },
   {
     "title": "代码清单19-4: CLI 无头通道白名单双验证（截至冻结版本实测，模型已化名）",
     "lang": "bash",
     "chapter_file": "chapter-019.md",
-    "line": 150,
+    "line": 165,
     "extracted_file": "src\\代码清单19-4_ CLI 无头通道白名单双验证（截至冻结版本实测，模型已化名）.sh",
     "source": null
   },
@@ -331,7 +331,7 @@
     "title": "代码清单21-5: openapi.yaml 新增路径块（实测照录）",
     "lang": "yaml",
     "chapter_file": "chapter-021.md",
-    "line": 171,
+    "line": 193,
     "extracted_file": "src\\代码清单21-5_ openapi.yaml 新增路径块（实测照录）.yml",
     "source": "code/saas-identity-platform-shared/generated/openapi/openapi.yaml"
   },
@@ -339,7 +339,7 @@
     "title": "代码清单22-1: Pi 无头执行与变更画面（实测节选；git 变更行按实测记录整理，路径与模型已化名）",
     "lang": "bash",
     "chapter_file": "chapter-022.md",
-    "line": 40,
+    "line": 55,
     "extracted_file": "src\\代码清单22-1_ Pi 无头执行与变更画面（实测节选；git 变更行按实测记录整理，路径与模型已化名）.sh",
     "source": null
   },
@@ -347,7 +347,7 @@
     "title": "代码清单22-2: 0003 号迁移脚本全文（实测照录）",
     "lang": "sql",
     "chapter_file": "chapter-022.md",
-    "line": 73,
+    "line": 88,
     "extracted_file": "src\\代码清单22-2_ 0003 号迁移脚本全文（实测照录）.sql",
     "source": "code/saas-identity-platform-shared/drizzle/0003_red_polaris.sql"
   },
@@ -355,7 +355,7 @@
     "title": "代码清单22-3: 基线幂等、落库执行与版本画面（实测节选；连接串与库名已化名，横幅表情略）",
     "lang": "bash",
     "chapter_file": "chapter-022.md",
-    "line": 99,
+    "line": 114,
     "extracted_file": "src\\代码清单22-3_ 基线幂等、落库执行与版本画面（实测节选；连接串与库名已化名，横幅表情略）.sh",
     "source": null
   },
@@ -363,7 +363,7 @@
     "title": "代码清单22-4: 插入与查询实测（语句按实测要点整理；输出行与报错照录）",
     "lang": "bash",
     "chapter_file": "chapter-022.md",
-    "line": 127,
+    "line": 142,
     "extracted_file": "src\\代码清单22-4_ 插入与查询实测（语句按实测要点整理；输出行与报错照录）.sh",
     "source": null
   },
@@ -387,7 +387,7 @@
     "title": "代码清单33-6: 修复 diff（两端回基线域，实测照录，化名提交 79b4bae）",
     "lang": "diff",
     "chapter_file": "chapter-033.md",
-    "line": 138,
+    "line": 162,
     "extracted_file": "src\\代码清单33-6_ 修复 diff（两端回基线域，实测照录，化名提交 79b4bae）.txt",
     "source": null
   }
