@@ -1,5 +1,11 @@
 # Pi from Basics to Practice - Code Listings
 
+## 📖 Buy the Book · 购买本书
+
+This repository is the companion code for the book. All editions & purchase links: **[https://author.xiangru.uk/books/pi](https://author.xiangru.uk/books/pi)**
+
+- Kindle（繁體中文）: https://www.amazon.com/dp/B0HNN6NKXX
+
 English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
 ## About This Book
